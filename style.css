@@ -1,0 +1,35 @@
+body{
+  font-family:sans-serif,arial;
+  background-color:#d6923eb5;
+  font-size:1rem;
+  line-height:1.8;
+}
+
+h1, h2, h3 {
+  font-family: Verdana, lora;
+  color:#333;
+  font-weight: 650;
+}
+
+.hero{
+background-color: #cec7c7;
+background-image: linear-gradient(rgba(148, 106, 106, 0.7), rgba(134, 106, 106, 0.7)) 
+url("thumbnail/image.jpeg");
+background-size: cover;
+background-position: center;
+text-align: justify;
+color:#e8dddd;
+padding: 0.8emrem;
+}
+
+.card{
+  background-color: rgb(171, 157, 137);
+}
+
+nav ul li a {
+  text-decoration:darkblue;
+}
+
+.text {
+  color: black;
+}
